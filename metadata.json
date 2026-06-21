@@ -1,0 +1,6 @@
+{
+  "name": "Jasa Renovasi Bogor",
+  "description": "Aplikasi jasa konstruksi dan renovasi rumah profesional di wilayah Bogor dan sekitarnya. Menyediakan layanan bangun baru, renovasi total, desain arsitektur & interior dengan estimasi RAB transparan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
